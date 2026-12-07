@@ -1,0 +1,1 @@
+{"cdp":"http://localhost:9222","out_dir":"hasil","steps":[{"action":"goto","timeout":60000,"url":"https://example.com","wait_until":"domcontentloaded"},{"action":"wait","ms":2000},{"action":"title"},{"action":"text","max":1000,"selector":"body"},{"action":"screenshot","path":"example.png"}],"tab":null}
